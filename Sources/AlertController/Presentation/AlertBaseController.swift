@@ -159,8 +159,10 @@
             view.addSubview(contentView)
             contentView.translatesAutoresizingMaskIntoConstraints = false
 
+            let centerXConstraint = contentView.centerXAnchor.constraint(equalTo: view.centerXAnchor)
+            centerXConstraint.priority = .defaultHigh
             NSLayoutConstraint.activate([
-                contentView.centerXAnchor.constraint(equalTo: contentLayoutGuide.centerXAnchor),
+                centerXConstraint,
                 contentView.centerYAnchor.constraint(equalTo: contentLayoutGuide.centerYAnchor),
                 contentView.leadingAnchor.constraint(greaterThanOrEqualTo: contentLayoutGuide.leadingAnchor),
                 contentView.trailingAnchor.constraint(lessThanOrEqualTo: contentLayoutGuide.trailingAnchor),
